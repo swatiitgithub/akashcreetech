@@ -60,13 +60,13 @@
     display: flex;
     gap: 40px;
     align-items: center;
-    border-right: 6px solid #66ff33;
+    border-right: 6px solid var( --primary-color);
     z-index: 5;
 }
 
 .counterBox h3 {
     font-size: 70px;
-    color: #66ff33;
+    color: var( --primary-color);
     margin: 0;
 }
 
@@ -127,7 +127,7 @@
 }
 
 .subTitle {
-    color: #66ff33;
+    color: var( --primary-color);
     font-weight: 600;
     letter-spacing: 2px;
 }

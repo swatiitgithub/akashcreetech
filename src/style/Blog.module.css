@@ -27,7 +27,7 @@
 }
 
 .title span {
-    color: #66ff33;
+    color: var( --primary-color);
     /* Vibrant green from your video */
 }
 
@@ -49,8 +49,8 @@
 }
 
 .allBtn:hover {
-    background: #66ff33;
-    border-color: #66ff33;
+    background: var( --primary-color);
+    border-color: var( --primary-color);
 }
 
 /* Right side cards styling */
@@ -73,7 +73,7 @@
 
 .card:hover {
     transform: translateY(-5px);
-    border-color: #66ff33;
+    border-color: var( --primary-color);
 }
 
 .content {
@@ -101,7 +101,7 @@
 }
 
 .date {
-    color: #66ff33;
+    color: var( --primary-color);
 }
 
 .author {

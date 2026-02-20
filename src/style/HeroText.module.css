@@ -5,7 +5,7 @@
 
 /* Hero Title */
 .title {
-    font-size: clamp(32px, 7vw, 90px);
+    font-size: clamp(28px, 5vw, 70px);
     line-height: clamp(38px, 8vw, 100px);
     font-weight: 700;
     color: white;
@@ -24,7 +24,7 @@
 }
 
 .highlight {
-    color: #66ff33;
+    color: var( --primary-color);
 }
 
 
@@ -32,7 +32,7 @@
 /* Button */
 .btn {
     margin-top: clamp(20px, 4vw, 30px);
-    background: #66ff33;
+    background: var( --primary-color);
     border: none;
     padding: clamp(10px, 2.5vw, 14px) clamp(18px, 4vw, 26px);
     border-radius: 50px;

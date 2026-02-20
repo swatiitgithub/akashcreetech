@@ -208,28 +208,28 @@ const ContactPage = () => {
       title: "Office Location",
       details: ["4517 Washington Avenue", "New York, NY 39495", "United States"],
       color: "#3b82f6",
-      gradient: "linear-gradient(135deg, #3b82f6, #60a5fa)"
+      // gradient: "linear-gradient(135deg, #3b82f6, #60a5fa)"
     },
     {
       icon: <FaHeadset />,
       title: "Contact Support",
       details: ["+1 (234) 567-8900", "+1 (987) 654-3210", "24/7 Support Available"],
       color: "#10b981",
-      gradient: "linear-gradient(135deg, #10b981, #34d399)"
+      // // gradient: "linear-gradient(135deg, #10b981, #34d399)"
     },
     {
       icon: <FaEnvelope />,
       title: "Email Address",
       details: ["hello@nexella.com", "support@nexella.com", "careers@nexella.com"],
       color: "#8b5cf6",
-      gradient: "linear-gradient(135deg, #8b5cf6, #a78bfa)"
+      // // gradient: "linear-gradient(135deg, #8b5cf6, #a78bfa)"
     },
     {
       icon: <FaClock />,
       title: "Business Hours",
       details: ["Mon - Fri: 9:00 AM - 6:00 PM", "Saturday: 10:00 AM - 4:00 PM", "Sunday: Emergency Support"],
       color: "#f59e0b",
-      gradient: "linear-gradient(135deg, #f59e0b, #fbbf24)"
+      // // gradient: "linear-gradient(135deg, #f59e0b, #fbbf24)"
     }
   ];
 
@@ -849,7 +849,9 @@ const ContactPage = () => {
                   <h4>Emergency Support</h4>
                   <p>24/7 technical support hotline</p>
                   <a href="tel:+11234567890" className={styles.emergencyPhone}>
-                    +1 (123) 456-7890
+                    {/* +1 (123) 456-7890 */}
+
+                    +91 8299619919
                   </a>
                 </div>
               </motion.div>
@@ -961,7 +963,7 @@ const ContactPage = () => {
             <h3>Need Immediate Assistance?</h3>
             <p>Call us now for instant support</p>
             <a href="tel:+11234567890" className={styles.ctaButton}>
-              <FaPhone /> +1 (123) 456-7890
+              <FaPhone /> +91 8299619919
             </a>
           </div>
         </div>

@@ -1,6 +1,6 @@
 /* Team.css */
 :root {
-  --neon-green: #88ff2a;
+  --neon-green: var(--primary-color);
   /* Updated to your specific color */
   --dark-bg: #050505;
   --card-bg: #0f0f0f;
@@ -56,7 +56,7 @@
 }
 
 .team-badge span.icon {
-  color: #88ff2a;
+  color: var(--primary-color);
   /* The ✦ symbol usually stays vibrant */
 }
 
@@ -72,7 +72,7 @@
 
 .team-title span {
   /* Using the requested vibrant green */
-  color: #88ff2a;
+  color: var(--primary-color);
   font-style: italic;
   font-family: 'Playfair Display', serif;
   /* Or any serif font available */

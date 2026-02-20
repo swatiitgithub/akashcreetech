@@ -96,39 +96,39 @@ export default function HowItWorks() {
     >
       <path
         d="M12 2L15.09 5.09L12 8.18L8.91 5.09L12 2Z"
-        fill="#66ff33"
-        stroke="#66ff33"
+        fill="var( --primary-color)"
+        stroke="var( --primary-color)"
         strokeWidth="1.5"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       <path
         d="M12 8.18L15.09 11.27L12 14.36L8.91 11.27L12 8.18Z"
-        fill="#66ff33"
-        stroke="#66ff33"
+        fill="var( --primary-color)"
+        stroke="var( --primary-color)"
         strokeWidth="1.5"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       <path
         d="M4 14.91L7.09 18L4 21.09L0.91 18L4 14.91Z"
-        fill="#66ff33"
-        stroke="#66ff33"
+        fill="var( --primary-color)"
+        stroke="var( --primary-color)"
         strokeWidth="1.5"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       <path
         d="M20 14.91L23.09 18L20 21.09L16.91 18L20 14.91Z"
-        fill="#66ff33"
-        stroke="#66ff33"
+        fill="var( --primary-color)"
+        stroke="var( --primary-color)"
         strokeWidth="1.5"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       <path
         d="M12 14.36V22"
-        stroke="#66ff33"
+        stroke="var( --primary-color)"
         strokeWidth="2"
         strokeLinecap="round"
       />
@@ -148,8 +148,8 @@ export default function HowItWorks() {
       {/* Rocket Body */}
       <path
         d="M12 2L16 7L12 12L8 7L12 2Z"
-        fill="#66ff33"
-        stroke="#66ff33"
+        fill="var( --primary-color)"
+        stroke="var( --primary-color)"
         strokeWidth="1.5"
         strokeLinecap="round"
         strokeLinejoin="round"
@@ -157,20 +157,20 @@ export default function HowItWorks() {
       {/* Rocket Tail */}
       <path
         d="M12 12V22"
-        stroke="#66ff33"
+        stroke="var( --primary-color)"
         strokeWidth="2"
         strokeLinecap="round"
       />
       {/* Wings */}
       <path
         d="M8 10L4 14"
-        stroke="#66ff33"
+        stroke="var( --primary-color)"
         strokeWidth="1.5"
         strokeLinecap="round"
       />
       <path
         d="M16 10L20 14"
-        stroke="#66ff33"
+        stroke="var( --primary-color)"
         strokeWidth="1.5"
         strokeLinecap="round"
       />

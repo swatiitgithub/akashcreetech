@@ -48,3 +48,33 @@ export const servicesData = [
         description: "Search Engine Optimization"
     },
 ];
+
+export const valuesData = [
+    {
+        title: "Client-Centric Growth",
+        description:
+            "Understanding business goals deeply to deliver meaningful and measurable results."
+    },
+    {
+        title: "Data-Driven Decisions",
+        description:
+            "Leveraging analytics and insights to build smarter, high-impact digital strategies."
+    },
+    {
+        title: "Technology & Innovation",
+        description:
+            "Using modern technology to create scalable, future-ready digital solutions."
+    },
+    {
+        title: "Sustainable Digital Success",
+        description:
+            "Driving long-term growth through performance, security, and efficiency."
+    },
+    // {
+    //     title: "Our Mission",
+    //     description:
+    //         "Our mission is to empower businesses with strategy, technology, and measurable digital growth."
+    // }
+];
+
+// export default valuesData;

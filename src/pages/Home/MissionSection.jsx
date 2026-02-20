@@ -1,15 +1,17 @@
 import { motion } from "framer-motion";
 import styles from "../../style/MissionSection.module.css";
 import { IoIosArrowDropright } from "react-icons/io";
+import { valuesData } from "../../components/data";
 
 const titleText = "Company Mission";
+const titleText2 = "Our mission is to empower businesses with strategy, technology, and measurable digital growth.";
 
-const listItems = [
-    "Digital Marketing",
-    "Branding Solution",
-    "Growth Tracking",
-    "Google Rankings"
-];
+// const listItems = [
+//     "Digital Marketing",
+//     "Branding Solution",
+//     "Growth Tracking",
+//     "Google Rankings"
+// ];
 
 const letterVariant = {
     hidden: { opacity: 0, rotateX: 90 },
@@ -57,6 +59,11 @@ const MissionSection = () => {
                             whileInView={{ scale: 1, rotate: 0 }}
                             transition={{ duration: 0.6 }}
                         />
+
+                        {/* <svg xmlns="http://www.w3.org/2000/svg" width="53" height="52" viewBox="0 0 53 52" fill="none">
+<path d="M45.24 33.54L26.46 15.1L7.68 33.54L0 26L26.46 0L52.91 26L45.24 33.54ZM26.46 12.3L45.24 30.71L50.07 25.97L26.46 2.8L2.85 26L7.68 30.71L26.46 12.3Z" fill="#ffffff"/>
+<path d="M26.27 51.4099L11.46 36.7799L26.46 21.7799L41.46 36.7799L26.27 51.4099ZM14.27 36.7699L26.27 48.6199L38.64 36.7599L26.46 24.5899L14.27 36.7699Z" fill="#fffff"/>
+</svg> */}
                         <h4 className={styles.title}>
                             {titleText.split("").map((char, i) => (
                                 <motion.span
@@ -79,7 +86,7 @@ const MissionSection = () => {
                         whileInView={{ opacity: 1 }}
                         transition={{ delay: 0.3, duration: 0.8 }}
                     >
-                        Nexella adopts a client-centric approach, focusing on understanding business's unique goals and challenges. By leveraging data analytics latest digital tools, the agency formulates.
+                        CreaTech Squads adopts a client-centric approach, focusing on understanding each business’s unique goals and challenges. By leveraging data analytics and the latest digital tools, we formulate result-driven strategies that deliver measurable growth.
                     </motion.p>
                 </motion.div>
 
@@ -90,25 +97,52 @@ const MissionSection = () => {
                     whileInView={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.8, delay: 0.2 }}
                 >
-                    <div className={styles.listGrid}>
-                        {listItems.map((item, index) => (
-                            <motion.div
-                                key={index}
-                                className={styles.listItem}
-                                custom={index}
-                                variants={itemVariant}
-                                initial="hidden"
-                                whileInView="visible"
-                                whileHover={{ scale: 1.05, x: 5 }}
-                                transition={{ type: "spring", stiffness: 300 }}
-                            >
-                                {/* <div className={styles.itemIcon}> */}
+                    <div>
+                        <div className={styles.listGrid}>
+                            {valuesData?.map((item, index) => (
+                                <motion.div
+                                    key={index}
+                                    className={styles.listItem}
+                                    custom={index}
+                                    variants={itemVariant}
+                                    initial="hidden"
+                                    whileInView="visible"
+                                    whileHover={{ scale: 1.05, x: 5 }}
+                                    transition={{ type: "spring", stiffness: 300 }}
+                                >
+                                    {/* <div className={styles.itemIcon}> */}
                                     <IoIosArrowDropright className={styles.itemIcon} />
-                                {/* </div> */}
-                                <span className={styles.itemText}>{item}</span>
-                            </motion.div>
-                        ))}
+                                    {/* </div> */}
+                                    <div className={styles.content}>
+
+                                        <div className={styles.itemText}>{item?.title}</div>
+                                        <span className={styles.itemText}>{item?.description}</span>
+                                    </div>
+                                </motion.div>
+                            ))}
+                        </div>
+
+
+                        <h4 className={styles.title}>
+                            {titleText2.split("").map((char, i) => (
+                                <motion.span
+                                    key={i}
+                                    custom={i}
+                                    variants={letterVariant}
+                                    initial="hidden"
+                                    whileInView="visible"
+                                    className={styles.char}
+                                    style={{fontSize:'22px' , textAlign:'center'}}
+                                >
+                                    {char === " " ? "\u00A0" : char}
+                                </motion.span>
+                            ))}
+                        </h4>
+
                     </div>
+
+
+
                 </motion.div>
 
             </div>

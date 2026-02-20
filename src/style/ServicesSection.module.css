@@ -28,7 +28,7 @@
 }
 
 .subTitle {
-    color: #66ff33;
+    color: var( --primary-color);
     letter-spacing: 1px;
     font-weight: 600;
 }
@@ -102,7 +102,7 @@
 /* Service Card Specifics */
 .serviceIcon img {
     width: 50px;
-    filter: drop-shadow(0 0 10px #66ff33);
+    filter: drop-shadow(0 0 10px var( --primary-color));
 }
 
 .serviceCard h3 {

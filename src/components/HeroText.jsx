@@ -1,10 +1,11 @@
 import { motion } from "framer-motion";
 import styles from "../style/HeroText.module.css";
+import { useNavigate } from "react-router-dom";
 
 const lines = [
-    "Innovation—Real",
-    "Clients Driven by",
-    "Marketing"
+    "Complete IT -",
+    "Digital Marketing Solution",
+    "Under One Roof"
 ];
 
 const letterAnimation = {
@@ -21,6 +22,10 @@ const letterAnimation = {
 };
 
 const HeroText = () => {
+
+    const navigate = useNavigate()
+
+
     return (
         <motion.div
             className={styles.textBox}
@@ -36,7 +41,7 @@ const HeroText = () => {
                                 custom={i}
                                 variants={letterAnimation}
                                 className={
-                                    line === "Marketing" ? styles.highlight : styles.letter
+                                    line === "Under One Roof" ? styles.highlight : styles.letter
                                 }
                             >
                                 {char === " " ? "\u00A0" : char}
@@ -50,6 +55,7 @@ const HeroText = () => {
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.95 }}
                 className={styles.btn}
+                onClick={() => navigate('/about')}
             >
                 Discover More <span>→</span>
             </motion.button>

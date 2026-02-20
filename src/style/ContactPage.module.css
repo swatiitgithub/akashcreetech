@@ -76,7 +76,7 @@
   align-items: center;
   gap: 10px;
   background: linear-gradient(135deg, rgba(102, 255, 51, 0.2), rgba(86, 204, 41, 0.2));
-  color: #66ff33;
+  color: var(--primary-color);
   padding: 12px 25px;
   border-radius: 30px;
   font-weight: 600;
@@ -96,12 +96,9 @@
 }
 
 .gradientText {
-  background: linear-gradient(135deg,
-      #66ff33 0%,
-      #4ad91a 25%,
-      #3cc214 50%,
-      #2eaa0f 75%,
-      #5ce62b 100%);
+  background: var(--primary-color);
+
+
   background-size: 300% 300%;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -135,7 +132,7 @@
   display: block;
   font-size: 2.5rem;
   font-weight: 800;
-  background: linear-gradient(135deg, #66ff33, #4ad91a);
+  background: linear-gradient(135deg, var(--primary-color), #4ad91a);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -166,7 +163,7 @@
   font-weight: 800;
   margin-bottom: 20px;
   color: #fff;
-  background: linear-gradient(135deg, #fff 0%, #66ff33 100%);
+  background: linear-gradient(135deg, #fff 0%, var(--primary-color) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -187,8 +184,8 @@
 }
 
 .infoCard {
-  background: rgba(255, 255, 255, 0.03);
-  backdrop-filter: blur(10px);
+  /* background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px); */
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 24px;
   padding: 40px 30px;
@@ -229,7 +226,7 @@
   font-size: 2rem;
   margin: 0 auto;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-  color: #66ff33;
+  color: var(--primary-color);
   background: rgba(102, 255, 51, 0.1);
 }
 
@@ -270,7 +267,7 @@
   right: 0;
   font-size: 0.9rem;
   font-weight: 600;
-  color: #66ff33;
+  color: var(--primary-color);
   white-space: nowrap;
 }
 
@@ -313,7 +310,7 @@
   left: 0;
   right: 0;
   height: 4px;
-  background: linear-gradient(90deg, #66ff33, #4ad91a, #3cc214);
+  background: linear-gradient(90deg, var(--primary-color), #4ad91a, #3cc214);
 }
 
 .formHeader {
@@ -326,7 +323,7 @@
   align-items: center;
   gap: 8px;
   background: linear-gradient(135deg, rgba(102, 255, 51, 0.2), rgba(86, 204, 41, 0.2));
-  color: #66ff33;
+  color: var(--primary-color);
   padding: 8px 20px;
   border-radius: 20px;
   font-weight: 600;
@@ -375,7 +372,7 @@
 }
 
 .formLabel.active {
-  color: #66ff33;
+  color: var(--primary-color);
 }
 
 .formInput,
@@ -393,7 +390,7 @@
 .formInput:focus,
 .formTextarea:focus {
   outline: none;
-  border-bottom-color: #66ff33;
+  border-bottom-color: var(--primary-color);
 }
 
 .formInput::placeholder,
@@ -406,7 +403,7 @@
   bottom: 0;
   left: 0;
   height: 2px;
-  background: #66ff33;
+  background: var(--primary-color);
   width: 0;
   transition: width 0.3s ease;
 }
@@ -447,11 +444,11 @@
 }
 
 .privacyNote svg {
-  color: #66ff33;
+  color: var(--primary-color);
 }
 
 .submitButton {
-  background: linear-gradient(135deg, #66ff33, #4ad91a);
+  background: linear-gradient(135deg, var(--primary-color), #4ad91a);
   color: #000;
   border: none;
   padding: 18px 40px;
@@ -505,7 +502,7 @@
 
 .successIcon {
   font-size: 4rem;
-  color: #66ff33;
+  color: var(--primary-color);
 }
 
 .successMessage h3 {
@@ -527,7 +524,7 @@
   bottom: 0;
   left: 0;
   height: 3px;
-  background: linear-gradient(90deg, #66ff33, #4ad91a);
+  background: linear-gradient(90deg, var(--primary-color), #4ad91a);
   animation: timer 5s linear forwards;
 }
 
@@ -557,7 +554,7 @@
   align-items: center;
   gap: 8px;
   background: linear-gradient(135deg, rgba(102, 255, 51, 0.2), rgba(86, 204, 41, 0.2));
-  color: #66ff33;
+  color: var(--primary-color);
   padding: 8px 20px;
   border-radius: 20px;
   font-weight: 600;
@@ -608,7 +605,7 @@
 
 .mapMarker {
   font-size: 3rem;
-  color: #66ff33;
+  color: var(--primary-color);
   margin-bottom: 20px;
 }
 
@@ -649,7 +646,7 @@
   font-size: 1rem;
   font-weight: 600;
   margin-bottom: 8px;
-  color: #66ff33;
+  color: var(--primary-color);
 }
 
 .detailItem p {
@@ -733,7 +730,7 @@
   font-weight: 800;
   margin-bottom: 20px;
   color: #fff;
-  background: linear-gradient(135deg, #fff 0%, #66ff33 100%);
+  background: linear-gradient(135deg, #fff 0%, var(--primary-color) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -772,7 +769,7 @@
 }
 
 .socialLink:hover {
-  background: #66ff33;
+  background: var(--primary-color);
   color: #000;
   transform: translateY(-5px);
   box-shadow: 0 15px 40px rgba(102, 255, 51, 0.3);
@@ -785,7 +782,7 @@
   transform: translateX(-50%);
   font-size: 0.8rem;
   font-weight: 600;
-  color: #66ff33;
+  color: var(--primary-color);
   white-space: nowrap;
   opacity: 0;
   transition: opacity 0.3s ease;
@@ -810,7 +807,7 @@
   display: block;
   font-size: 2rem;
   font-weight: 800;
-  background: linear-gradient(135deg, #66ff33, #4ad91a);
+  background: linear-gradient(135deg, var(--primary-color), #4ad91a);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -830,7 +827,7 @@
   bottom: 30px;
   left: 50%;
   transform: translateX(-50%);
-  background: linear-gradient(135deg, rgba(102, 255, 51, 0.95), rgba(86, 204, 41, 0.95));
+  /* background: var(--primary-color); */
   backdrop-filter: blur(20px);
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 20px;
@@ -887,8 +884,8 @@
 }
 
 /* Custom color variables for cards */
-.infoCard:nth-child(1) {
-  --card-gradient: linear-gradient(135deg, #66ff33, #4ad91a);
+/* .infoCard:nth-child(1) {
+  --card-gradient: linear-gradient(135deg, var(--primary-color), #4ad91a);
 }
 
 .infoCard:nth-child(2) {
@@ -905,7 +902,7 @@
 
 .infoCard:hover .cardGlow {
   opacity: 0.3;
-}
+} */
 
 /* Responsive Design */
 @media (max-width: 768px) {

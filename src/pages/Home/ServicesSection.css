@@ -22,7 +22,7 @@
 }
 
 .services-title span {
-    color: #66ff33;
+    color: var( --primary-color);
     font-style: italic;
 }
 
@@ -112,14 +112,14 @@
 
 .swiper-slide-active .service-card {
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
-    border-color: #66ff33;
+    border-color: var( --primary-color);
     background: #000;
 }
 
 .swiper-slide-prev .service-card,
 .swiper-slide-next .service-card {
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-    border-color: #66ff33;
+    border-color: var( --primary-color);
     opacity: 0.9;
 }
 
@@ -183,7 +183,7 @@
 
 .service-subtitle {
     font-size: clamp(1rem, 2vw, 1.25rem);
-    color: #66ff33;
+    color: var( --primary-color);
     margin: 0 0 10px;
     font-weight: 600;
 }
@@ -202,7 +202,7 @@
 }
 
 .service-title a:hover {
-    color: #66ff33;
+    color: var( --primary-color);
 }
 
 .service-details {
@@ -225,7 +225,7 @@
 
 /* 1. Green Text Button */
 .read-more-text {
-    background: #66ff33;
+    background: var( --primary-color);
     color: #000;
     padding: clamp(10px, 2vw, 12px) clamp(20px, 4vw, 28px);
     border-radius: 30px;
@@ -264,7 +264,7 @@
 }
 
 .read-more-icon:hover {
-    background: #66ff33;
+    background: var( --primary-color);
     transform: rotate(45deg);
 }
 
@@ -290,7 +290,7 @@
     left: -100%;
     width: 100%;
     height: 2px;
-    background: linear-gradient(90deg, transparent, #66ff33);
+    background: linear-gradient(90deg, transparent, var( --primary-color));
     animation: btn-anim1 2s linear infinite;
 }
 
@@ -299,7 +299,7 @@
     right: 0;
     width: 2px;
     height: 100%;
-    background: linear-gradient(180deg, transparent, #66ff33);
+    background: linear-gradient(180deg, transparent, var( --primary-color));
     animation: btn-anim2 2s linear infinite;
     animation-delay: 0.5s;
 }
@@ -309,7 +309,7 @@
     right: -100%;
     width: 100%;
     height: 2px;
-    background: linear-gradient(270deg, transparent, #66ff33);
+    background: linear-gradient(270deg, transparent, var( --primary-color));
     animation: btn-anim3 2s linear infinite;
     animation-delay: 1s;
 }
@@ -319,7 +319,7 @@
     left: 0;
     width: 2px;
     height: 100%;
-    background: linear-gradient(360deg, transparent, #66ff33);
+    background: linear-gradient(360deg, transparent, var( --primary-color));
     animation: btn-anim4 2s linear infinite;
     animation-delay: 1.5s;
 }
@@ -403,8 +403,8 @@
 
 .swiper-button-next:hover,
 .swiper-button-prev:hover {
-    background: #66ff33;
-    border-color: #66ff33;
+    background: var( --primary-color);
+    border-color: var( --primary-color);
     transform: translateY(-50%) scale(1.1);
 }
 
@@ -428,7 +428,7 @@
 }
 
 .swiper-pagination-bullet-active {
-    background: #66ff33;
+    background: var( --primary-color);
     transform: scale(1.4);
     box-shadow: 0 0 10px rgba(74, 222, 128, 0.5);
 }
@@ -722,7 +722,7 @@
     }
 
     .read-more-icon:active {
-        background: #66ff33;
+        background: var( --primary-color);
         transform: rotate(45deg);
     }
 }

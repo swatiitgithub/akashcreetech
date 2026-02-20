@@ -20,7 +20,7 @@
     position: relative;
     overflow: hidden;
     background: linear-gradient(rgba(0, 0, 0, .7), rgba(0, 0, 0, .7)),
-        url("../../public/assets/page-title-bg.png") center/cover no-repeat;
+        url("../../public/assets/creativedesign.jpeg") center/cover no-repeat;
 }
 
 .heroSection::before {
@@ -30,7 +30,7 @@
     left: 0;
     right: 0;
     height: 1px;
-    background: linear-gradient(90deg, transparent, #66ff33, transparent);
+    background: linear-gradient(90deg, transparent, var( --primary-color), transparent);
 }
 
 .heroContent {
@@ -55,7 +55,7 @@
 .sectionBadge {
     display: inline-block;
     background: linear-gradient(135deg, rgba(102, 255, 51, 0.2), rgba(86, 204, 41, 0.2));
-    color: #66ff33;
+    color: var( --primary-color);
     padding: 8px 20px;
     border-radius: 30px;
     font-weight: 600;
@@ -71,7 +71,7 @@
     line-height: 1.2;
     margin-bottom: 40px;
     color: #fff;
-    background: linear-gradient(135deg, #fff 0%, #66ff33 100%);
+    background: linear-gradient(135deg, #fff 0%, var( --primary-color) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -98,7 +98,7 @@
 .experienceNumber {
     font-size: 2.5rem;
     font-weight: 800;
-    background: linear-gradient(135deg, #66ff33, #4ad91a);
+    background: linear-gradient(135deg, var( --primary-color), #4ad91a);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -108,6 +108,7 @@
     font-size: 0.9rem;
     color: #aaa;
     line-height: 1.4;
+    font-weight: 900;
 }
 
 .heroDescription {
@@ -122,7 +123,7 @@
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    background: linear-gradient(135deg, #66ff33, #4ad91a);
+    background: linear-gradient(135deg, var( --primary-color), #4ad91a);
     color: #000;
     border: none;
     padding: 16px 32px;
@@ -156,7 +157,12 @@
     border-radius: 20px;
     overflow: hidden;
     position: relative;
-    background: linear-gradient(135deg, rgba(102, 255, 51, 0.3), rgba(86, 204, 41, 0.3));
+    height: 300px;
+    /* important */
+    background-image: url('../../public/assets/craetedesign.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .imageContent {
@@ -165,7 +171,9 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8));
+    background: linear-gradient(135deg,
+            rgba(0, 0, 0, 0.6),
+            rgba(0, 0, 0, 0.8));
     padding: 20px;
 }
 
@@ -175,6 +183,7 @@
     color: white;
     text-align: center;
 }
+
 
 /* Stats Section */
 .statsSection {
@@ -203,7 +212,7 @@
     font-weight: 800;
     margin-bottom: 15px;
     color: #fff;
-    background: linear-gradient(135deg, #fff 0%, #66ff33 100%);
+    background: linear-gradient(135deg, #fff 0%, var( --primary-color) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -258,7 +267,7 @@
 .statIcon {
     font-size: 2.5rem;
     filter: drop-shadow(0 0 10px rgba(102, 255, 51, 0.3));
-    color: #66ff33;
+    color: var( --primary-color);
 }
 
 .statNumber {
@@ -335,7 +344,7 @@
     display: block;
     font-size: 2rem;
     font-weight: 800;
-    color: #66ff33;
+    color: var( --primary-color);
     margin-bottom: 5px;
 }
 
@@ -397,7 +406,7 @@
 .serviceIcon {
     font-size: 3rem;
     margin-bottom: 20px;
-    color: #66ff33;
+    color: var( --primary-color);
 }
 
 .serviceTitle {
@@ -449,7 +458,7 @@
     font-weight: 800;
     color: #fff;
     margin: 0 0 30px 0;
-    background: linear-gradient(135deg, #fff 0%, #66ff33 100%);
+    background: linear-gradient(135deg, #fff 0%, var( --primary-color) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -527,12 +536,12 @@
     left: 0;
     width: 4px;
     height: 100%;
-    background: linear-gradient(to bottom, #66ff33, #4ad91a);
+    background: linear-gradient(to bottom, var( --primary-color), #4ad91a);
 }
 
 .quoteIcon {
     font-size: 2.5rem;
-    color: #66ff33;
+    color: var( --primary-color);
     margin-bottom: 20px;
 }
 
@@ -583,12 +592,12 @@
 
 .happyBadge {
     font-size: 1.5rem;
-    color: #66ff33;
+    color: var( --primary-color);
 }
 
 .happyText {
     font-weight: 600;
-    color: #66ff33;
+    color: var( --primary-color);
 }
 
 /* Company Section */
@@ -632,7 +641,7 @@
 .companyLogo {
     font-size: 2.5rem;
     font-weight: 800;
-    color: #66ff33;
+    color: var( --primary-color);
     margin: 0 0 20px 0;
 }
 
@@ -661,7 +670,7 @@
     display: block;
     font-size: 2.5rem;
     font-weight: 800;
-    color: #66ff33;
+    color: var( --primary-color);
     margin-bottom: 10px;
 }
 
@@ -694,7 +703,7 @@
 
 /* Custom color variables for stats */
 .statCard:nth-child(1) {
-    --stat-color: #66ff33;
+    --stat-color: var( --primary-color);
 }
 
 .statCard:nth-child(2) {

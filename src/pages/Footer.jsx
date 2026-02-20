@@ -58,7 +58,7 @@ const Footer = () => {
     initial: { x: 0 },
     hover: {
       x: 8,
-      color: "#66ff33",
+      color: "var(--primary-color)",
       transition: {
         type: "spring",
         stiffness: 400,
@@ -156,7 +156,7 @@ const Footer = () => {
                     aria-label={`Follow us on ${social.name}`}
                     whileHover={{
                       y: -5,
-                      backgroundColor: "#66ff33",
+                      backgroundColor: "var(--primary-color)",
                       rotate: 360,
                       color: "#000",
                       transition: {
@@ -306,7 +306,7 @@ const Footer = () => {
                 <motion.a
                   href={`/${item.toLowerCase().replace(/\s+|'/g, '-')}`}
                   className={styles.bottomLink}
-                  whileHover={{ y: -2, color: "#66ff33" }}
+                  whileHover={{ y: -2, color: "var(--primary-color)" }}
                 >
                   {item}
                 </motion.a>

@@ -29,7 +29,7 @@
 
 /* Button */
 .callBtn {
-  background: linear-gradient(135deg, #00ff99, #00cc66);
+  background: var(--primary-color);
   border: none;
   color: black;
   padding: 10px 18px;
@@ -75,7 +75,7 @@
 }
 
 .mobileBtn {
-  background: linear-gradient(135deg, #00ff99, #00cc66);
+  background: var(--primary-color);
   border: none;
   color: black;
   padding: 12px;

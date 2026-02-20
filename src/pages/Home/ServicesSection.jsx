@@ -50,11 +50,11 @@ const ServicesSection = () => {
                     slidesPerView={1}
                     centeredSlides={true}
                     loop={true}
-                    autoplay={{
-                        delay: 4000,
-                        disableOnInteraction: false,
-                        pauseOnMouseEnter: true,
-                    }}
+                    // autoplay={{
+                    //     delay: 4000,
+                    //     disableOnInteraction: false,
+                    //     pauseOnMouseEnter: true,
+                    // }}
                     speed={800}
                     navigation={{
                         nextEl: '.swiper-button-next',

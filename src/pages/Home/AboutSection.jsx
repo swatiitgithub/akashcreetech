@@ -61,8 +61,8 @@ const AboutSection = () => {
                             transition={{ duration: 0.8, delay: 0.2 }}
                         >
                             <div className={styles.counterBox}>
-                                <h3>30<span>+</span></h3>
-                                <p>Industrial Years of Experience</p>
+                                <h3>9<span>+</span></h3>
+                                <p> Years of Experience</p>
                             </div>
 
                             <div className={styles.cardDivider}></div>
@@ -72,9 +72,7 @@ const AboutSection = () => {
                                     <img src={'/assets/iconss.png'} alt="Icon" />
                                 </div>
                                 <p>
-                                    Nexella is a dynamic digital marketing agency
-                                    dedicated to empowering businesses through
-                                    innovative and results-driven online.
+                                    CreaTech Squads is a dynamic digital solutions company dedicated to empowering businesses through innovative and results-driven digital strategies.
                                 </p>
                                 <div className={styles.buttonGroup}>
                                     <button className={styles.moreBtn}>More About</button>
@@ -117,7 +115,7 @@ const AboutSection = () => {
                 />
             </section>
 
-           
+
         </>
     );
 };

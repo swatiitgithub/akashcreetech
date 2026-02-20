@@ -70,7 +70,7 @@
     width: 32px;
     height: 32px;
     border-radius: 50%;
-    background: #66ff33;
+    background: var( --primary-color);
     color: black;
     display: flex;
     align-items: center;

@@ -54,8 +54,8 @@
 .grid-item:hover .image-wrapper::before,
 .grid-item:hover .icon-wrapper::before,
 .item-center:hover .center-wrapper::before {
-    border-top-color: #66ff33;
-    border-bottom-color: #66ff33;
+    border-top-color: var( --primary-color);
+    border-bottom-color: var( --primary-color);
     animation: spin-border 2s linear infinite;
 }
 
@@ -236,7 +236,7 @@
 }
 
 .highlight-text {
-    color: #66ff33;
+    color: var( --primary-color);
     font-style: italic;
     font-weight: 400;
 }
@@ -285,7 +285,7 @@
 
 /* Card Specifics */
 .card-1 {
-    background-color: #66ff33;
+    background-color: var( --primary-color);
     color: black;
     width: 70%;
     z-index: 4;

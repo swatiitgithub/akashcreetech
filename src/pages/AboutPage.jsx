@@ -30,19 +30,63 @@ const AboutPage = () => {
     // Stats data
     const stats = [
         { number: "40+", label: "Awards Won", icon: <FaTrophy />, color: "#FFD700" },
-        { number: "0002", label: "Projects Completed", icon: <FaCheckCircle />, color: "#10B981" },
-        { number: "23%", label: "Client Success Rate", icon: <FaStar />, color: "#3B82F6" },
-        { number: "8+", label: "Expert Members", icon: <FaUsers />, color: "#8B5CF6" }
+        { number: "230+", label: "Projects Completed", icon: <FaCheckCircle />, color: "#10B981" },
+        { number: "92%", label: "Client Success Rate", icon: <FaStar />, color: "#3B82F6" },
+        { number: "55+", label: "Expert Members", icon: <FaUsers />, color: "#8B5CF6" }
     ];
 
     // Services data
     const services = [
-        { number: "001", title: "Branding And Identity", description: "Building memorable brand identities", icon: "🎨" },
-        { number: "002", title: "Product Design Solutions", description: "Creating intuitive product designs", icon: "📱" },
-        { number: "003", title: "Marketing", description: "Strategic marketing campaigns", icon: "📈" },
-        { number: "004", title: "Social Media Marketing", description: "Leveraging social platforms", icon: "💬" }
-    ];
+        {
+            number: "001",
+            title: "SEO Optimization",
+            description: "Helping your business rank higher and get discovered online",
+            icon: "🔍"
+        },
+        {
+            number: "002",
+            title: "Website & App Development",
+            description: "Building fast, modern and professional digital experiences",
+            icon: "💻"
+        },
+        {
+            number: "003",
+            title: "Custom Software (CRM / ERP)",
+            description: "Streamlining operations with scalable business solutions",
+            icon: "⚙️"
+        },
+        {
+            number: "004",
+            title: "Amazon & Flipkart Management",
+            description: "Boosting reach, visibility and marketplace conversions",
+            icon: "🛒"
+        },
+        {
+            number: "005",
+            title: "Social Media Management",
+            description: "Growing brand presence, engagement and quality leads",
+            icon: "📲"
+        },
+        {
+            number: "006",
+            title: "Cyber Security Solutions",
+            description: "Protecting your business with advanced security systems",
+            icon: "🔐"
+        },
+        {
+            number: "007",
+            title: "Content Creation",
+            description: "Crafting compelling content that resonates with your audience",
+            icon: "✍️"
 
+        },
+        {
+            number: "008",
+            title: "Digital Advertising",
+            description: "Driving targeted traffic and maximizing ROI with strategic ad campaigns",
+            icon: "📈"
+        }
+    ];
     // Animation variants
     const containerVariants = {
         hidden: { opacity: 0 },
@@ -143,7 +187,8 @@ const AboutPage = () => {
                                     className={styles.heroTitle}
                                     variants={itemVariants}
                                 >
-                                    Reimagining the brand potential with best digital marketing
+                                    {/* Reimagining the brand potential with best digital marketing */}
+                                    Reimagining digital excellence with CreaTech Squads
                                 </motion.h1>
 
                                 <motion.div
@@ -151,9 +196,9 @@ const AboutPage = () => {
                                     variants={itemVariants}
                                     whileHover={{ scale: 1.05 }}
                                 >
-                                    <span className={styles.experienceNumber}>2</span>
+                                    <span className={styles.experienceNumber}>9</span>
                                     <span className={styles.experienceText}>
-                                        Industrial Years<br />of Experience
+                                        Years<br />of Experience
                                     </span>
                                 </motion.div>
 
@@ -161,12 +206,14 @@ const AboutPage = () => {
                                     className={styles.heroDescription}
                                     variants={itemVariants}
                                 >
-                                    Nexella is a dynamic creative digital marketing agency dedicated to empowering businesses through innovative and results-driven online strategies.
+                                    {/* Nexella is a dynamic creative digital marketing agency dedicated to empowering businesses through innovative and results-driven online strategies. */}
+
+                                    CreaTech Squads is a dynamic and innovative digital solutions company dedicated to empowering businesses through strategic, result-oriented online growth and technology-driven solutions.
                                 </motion.p>
 
                                 <motion.button
                                     className={styles.primaryButton}
-                                    variants={itemVariants}
+                                    variants={itemVariants} heroTitleheroTitle
                                     whileHover={{ scale: 1.05 }}
                                     whileTap={{ scale: 0.95 }}
                                 >
@@ -192,16 +239,22 @@ const AboutPage = () => {
                                             repeat: Infinity,
                                             ease: "easeInOut"
                                         }}
+                                        // style={{backGroundImage:"url(/assets/digitalstrategy.jpeg)"}}
+                                        style={{
+                                            backgroundImage: "url('/assets/digitalstrategy.jpeg')",
+                                            backgroundSize: "cover",
+                                            backgroundPosition: "center"
+                                        }}
                                     >
                                         <div className={styles.imageContent}>
                                             <span>Digital Strategy</span>
+
+
                                         </div>
                                     </motion.div>
                                     <motion.div
                                         className={styles.imageCard}
-                                        animate={{
-                                            y: [0, 10, 0]
-                                        }}
+                                        animate={{ y: [0, 10, 0] }}
                                         transition={{
                                             duration: 3,
                                             repeat: Infinity,
@@ -213,6 +266,7 @@ const AboutPage = () => {
                                             <span>Creative Design</span>
                                         </div>
                                     </motion.div>
+
                                 </div>
                             </motion.div>
                         </div>
@@ -240,7 +294,7 @@ const AboutPage = () => {
                                 animate={statsInView ? { scale: 1 } : {}}
                                 transition={{ type: "spring" }}
                             >
-                                Nexella Success
+                                CreaTech Success
                             </motion.h2>
                             <motion.p
                                 className={styles.sectionSubtitle}
@@ -316,11 +370,11 @@ const AboutPage = () => {
                                 </div>
                                 <div className={styles.extraStats}>
                                     <div className={styles.extraStat}>
-                                        <span className={styles.extraNumber}>23%</span>
+                                        <span className={styles.extraNumber}>87%</span>
                                         <span className={styles.extraLabel}>TRUSTED CLIENTS</span>
                                     </div>
                                     <div className={styles.extraStat}>
-                                        <span className={styles.extraNumber}>28K</span>
+                                        <span className={styles.extraNumber}>750+</span>
                                         <span className={styles.extraLabel}>HAPPY CUSTOMERS</span>
                                     </div>
                                 </div>
@@ -409,7 +463,7 @@ const AboutPage = () => {
                                     animate={creativeInView ? { scale: 1 } : {}}
                                     transition={{ type: "spring", delay: 0.2 }}
                                 >
-                                    Creative Works!
+                                    Creative Solutions at CreaTech Squads!
                                 </motion.h2>
                                 <motion.p
                                     className={styles.creativeDescription}
@@ -417,7 +471,7 @@ const AboutPage = () => {
                                     animate={creativeInView ? { y: 0, opacity: 1 } : {}}
                                     transition={{ delay: 0.3 }}
                                 >
-                                    At Nexella, we don't just run campaigns—we build digital relationships that grow brands and deliver measurable impact. Our success lies in making our clients unforgettable online.
+                                    At CreaTech Squads, we don’t just deliver services — we create powerful digital ecosystems that help businesses grow, scale, and succeed. Our expertise in SEO, development, eCommerce management, and digital strategy ensures measurable results and long-term impact for every brand we work with.``
                                 </motion.p>
                             </motion.div>
 
