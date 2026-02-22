@@ -54,9 +54,47 @@
 .grid-item:hover .image-wrapper::before,
 .grid-item:hover .icon-wrapper::before,
 .item-center:hover .center-wrapper::before {
-    border-top-color: var( --primary-color);
-    border-bottom-color: var( --primary-color);
+    border-top-color: var(--primary-color);
+    border-bottom-color: var(--primary-color);
     animation: spin-border 2s linear infinite;
+}
+
+/* Green sweep animation on hover for icon items */
+.grid-item:hover .icon-wrapper,
+.item-center:hover .center-wrapper {
+    border-color: var(--primary-color);
+    background-image: linear-gradient(120deg,
+            transparent 0%,
+            transparent 25%,
+            var(--primary-color) 50%,
+            transparent 75%,
+            transparent 100%);
+    background-size: 250% 100%;
+    background-position: 100% 0;
+    animation: green-sweep 1.5s ease infinite;
+    transition: border-color 0.3s ease;
+}
+
+@keyframes green-sweep {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+.grid-item:hover .icon-wrapper img,
+.item-center:hover .center-wrapper img {
+    filter: drop-shadow(0 0 6px var(--primary-color));
+    transition: filter 0.3s ease;
+}
+
+.grid-item:hover .icon-wrapper span,
+.item-center:hover .highlight-label {
+    color: var(--primary-color);
+    transition: color 0.3s ease;
 }
 
 @keyframes spin-border {
@@ -160,7 +198,7 @@
 /* ROW 2 (MIDDLE) */
 .item-4 {
     top: 50%;
-    left: 0;
+    left: 20px;
     transform: translateY(-50%);
 }
 
@@ -170,7 +208,7 @@
 
 .item-5 {
     top: 50%;
-    left: 140px;
+    left: 200px;
     transform: translateY(-50%);
     z-index: 4;
 }
@@ -182,7 +220,7 @@
 /* Center Sketch */
 .item-center {
     top: 50%;
-    left: 54%;
+    left: 80%;
     transform: translate(-50%, -50%);
     z-index: 100 !important;
 }
@@ -236,7 +274,7 @@
 }
 
 .highlight-text {
-    color: var( --primary-color);
+    color: var(--primary-color);
     font-style: italic;
     font-weight: 400;
 }
@@ -285,7 +323,7 @@
 
 /* Card Specifics */
 .card-1 {
-    background-color: var( --primary-color);
+    background-color: var(--primary-color);
     color: black;
     width: 70%;
     z-index: 4;
