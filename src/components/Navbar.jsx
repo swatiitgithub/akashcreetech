@@ -73,8 +73,8 @@ const Navbar = () => {
             transition={{ duration: 0.4 }}
           >
             {menuItems.map((item) => (
-              <div key={item} className={styles.mobileItem}>
-                {item}
+              <div key={item.name} className={styles.mobileItem} onClick={() => { navigate(item?.path); setOpen(false); }}>
+                {item.name}
               </div>
             ))}
 

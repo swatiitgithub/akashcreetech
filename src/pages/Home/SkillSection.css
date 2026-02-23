@@ -20,7 +20,7 @@
 /* --- Left Side: Visual Grid --- */
 .skill-visuals {
     flex: 1;
-    min-width: 650px;
+    min-width: 300px;
     position: relative;
     display: flex;
     justify-content: center;
@@ -34,7 +34,9 @@
     margin: 0 auto;
 }
 
-/* --- Hover Effects: Rotating Green Circle --- */
+/* --- Hover Effects: Rotating Green Circle (outside only) --- */
+
+/* Default ::before ring — invisible */
 .grid-item .image-wrapper::before,
 .grid-item .icon-wrapper::before,
 .item-center .center-wrapper::before {
@@ -45,50 +47,41 @@
     right: -5px;
     bottom: -5px;
     border-radius: 50%;
-    border: 2px solid transparent;
-    transition: all 0.3s ease;
-    z-index: -1;
+    border: 2.5px solid transparent;
+    transition: border-color 0.3s ease;
+    z-index: 10;
+    pointer-events: none;
 }
 
-/* Hover state: Show green border and spin */
-.grid-item:hover .image-wrapper::before,
+/* Hover: green ring spins OUTSIDE the icon circle — exactly 2 rotations */
 .grid-item:hover .icon-wrapper::before,
 .item-center:hover .center-wrapper::before {
     border-top-color: var(--primary-color);
-    border-bottom-color: var(--primary-color);
-    animation: spin-border 2s linear infinite;
+    border-right-color: var(--primary-color);
+    animation: spin-border-once 1.6s linear;
 }
 
-/* Green sweep animation on hover for icon items */
+/* Image wrappers: subtle spin on hover too */
+.grid-item:hover .image-wrapper::before {
+    border-top-color: var(--primary-color);
+    border-bottom-color: var(--primary-color);
+    animation: spin-border-once 1.6s linear;
+}
+
+/* NO green color inside icon — remove background sweep */
 .grid-item:hover .icon-wrapper,
 .item-center:hover .center-wrapper {
-    border-color: var(--primary-color);
-    background-image: linear-gradient(120deg,
-            transparent 0%,
-            transparent 25%,
-            var(--primary-color) 50%,
-            transparent 75%,
-            transparent 100%);
-    background-size: 250% 100%;
-    background-position: 100% 0;
-    animation: green-sweep 1.5s ease infinite;
+    border-color: transparent;
+    background-image: none;
+    background-color: #000;
     transition: border-color 0.3s ease;
-}
-
-@keyframes green-sweep {
-    0% {
-        background-position: 200% 0;
-    }
-
-    100% {
-        background-position: -200% 0;
-    }
 }
 
 .grid-item:hover .icon-wrapper img,
 .item-center:hover .center-wrapper img {
     filter: drop-shadow(0 0 6px var(--primary-color));
-    transition: filter 0.3s ease;
+    animation: icon-spin 1.6s linear;
+    transform-origin: center center;
 }
 
 .grid-item:hover .icon-wrapper span,
@@ -104,6 +97,16 @@
 
     100% {
         transform: rotate(360deg);
+    }
+}
+
+@keyframes spin-border-once {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(720deg);
     }
 }
 
@@ -126,7 +129,7 @@
     width: 135px;
     height: 135px;
     border-radius: 50%;
-    overflow: hidden;
+    overflow: visible;
     position: relative;
     background-color: #000;
     border: 1px solid #222;
@@ -153,6 +156,8 @@
     height: auto;
     margin-bottom: 8px;
     object-fit: contain;
+    transform-origin: center center;
+    display: block;
 }
 
 .icon-wrapper span,
@@ -254,7 +259,7 @@
 /* --- Right Side: Content --- */
 .skill-content {
     flex: 1;
-    min-width: 500px;
+    min-width: 280px;
     padding-left: 50px;
 }
 
@@ -346,7 +351,7 @@
 .card-4 {
     background-color: #000000;
     color: white;
-    /* width: 100%; */
+    width: 100%;
     z-index: 1;
     border: 1px solid #333;
 }
@@ -576,8 +581,9 @@
 
     .skill-card {
         padding: 12px 25px;
-        height: 60px;
-        /* width: 100% ; */
+        height: auto;
+        min-height: 56px;
+        width: 100% !important;
         margin: 0 !important;
     }
 
