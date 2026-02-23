@@ -1,3 +1,7 @@
+/* ============================================
+   SKILL SECTION
+   ============================================ */
+
 .skill-section {
     background-color: #0b0b0b;
     color: white;
@@ -17,7 +21,10 @@
     gap: 40px;
 }
 
-/* --- Left Side: Visual Grid --- */
+/* ============================================
+   LEFT SIDE: Visual Grid
+   ============================================ */
+
 .skill-visuals {
     flex: 1;
     min-width: 300px;
@@ -34,7 +41,9 @@
     margin: 0 auto;
 }
 
-/* --- Hover Effects: Rotating Green Circle (outside only) --- */
+/* ============================================
+   HOVER EFFECTS
+   ============================================ */
 
 /* Default ::before ring — invisible */
 .grid-item .image-wrapper::before,
@@ -53,7 +62,7 @@
     pointer-events: none;
 }
 
-/* Hover: green ring spins OUTSIDE the icon circle — exactly 2 rotations */
+/* Hover: green ring spins OUTSIDE the icon circle — 2 rotations (720deg) */
 .grid-item:hover .icon-wrapper::before,
 .item-center:hover .center-wrapper::before {
     border-top-color: var(--primary-color);
@@ -61,14 +70,14 @@
     animation: spin-border-once 1.6s linear;
 }
 
-/* Image wrappers: subtle spin on hover too */
+/* Image wrappers: green ring on hover */
 .grid-item:hover .image-wrapper::before {
     border-top-color: var(--primary-color);
     border-bottom-color: var(--primary-color);
     animation: spin-border-once 1.6s linear;
 }
 
-/* NO green color inside icon — remove background sweep */
+/* NO green color inside icon */
 .grid-item:hover .icon-wrapper,
 .item-center:hover .center-wrapper {
     border-color: transparent;
@@ -77,6 +86,7 @@
     transition: border-color 0.3s ease;
 }
 
+/* Icon IMAGE spins 2 times (720deg) on hover */
 .grid-item:hover .icon-wrapper img,
 .item-center:hover .center-wrapper img {
     filter: drop-shadow(0 0 6px var(--primary-color));
@@ -90,16 +100,11 @@
     transition: color 0.3s ease;
 }
 
-@keyframes spin-border {
-    0% {
-        transform: rotate(0deg);
-    }
+/* ============================================
+   KEYFRAMES
+   ============================================ */
 
-    100% {
-        transform: rotate(360deg);
-    }
-}
-
+/* Border ring spins — 720deg = 2 full rounds */
 @keyframes spin-border-once {
     0% {
         transform: rotate(0deg);
@@ -110,7 +115,21 @@
     }
 }
 
-/* General Grid Item Styles */
+/* Icon image spins on its own center — 720deg = 2 full rounds */
+@keyframes icon-spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(720deg);
+    }
+}
+
+/* ============================================
+   GRID ITEMS — General
+   ============================================ */
+
 .grid-item {
     position: absolute;
     transition: transform 1.3s ease;
@@ -122,7 +141,10 @@
     z-index: 10;
 }
 
-/* --- Uniform Wrapper Sizing --- */
+/* ============================================
+   WRAPPER SIZING
+   ============================================ */
+
 .image-wrapper,
 .icon-wrapper,
 .center-wrapper {
@@ -139,7 +161,9 @@
     justify-content: center;
 }
 
+/* Clip photo images inside their circle */
 .image-wrapper {
+    overflow: hidden;
     padding: 8px;
 }
 
@@ -171,14 +195,15 @@
     z-index: 5;
 }
 
-/* Hide old heavy glow */
 .pulse-glow {
     display: none;
 }
 
-/* --- Strict 3-Row Positioning Logic --- */
+/* ============================================
+   GRID ITEM POSITIONS — 3 Row Layout
+   ============================================ */
 
-/* ROW 1 (TOP) */
+/* ROW 1 — TOP */
 .item-1 {
     top: 0;
     left: 40px;
@@ -200,7 +225,7 @@
     right: 40px;
 }
 
-/* ROW 2 (MIDDLE) */
+/* ROW 2 — MIDDLE */
 .item-4 {
     top: 50%;
     left: 20px;
@@ -222,7 +247,7 @@
     transform: translateY(-50%) scale(1.1);
 }
 
-/* Center Sketch */
+/* CENTER — Sketch */
 .item-center {
     top: 50%;
     left: 80%;
@@ -234,7 +259,7 @@
     transform: translate(-50%, -50%) scale(1.1);
 }
 
-/* ROW 3 (BOTTOM) */
+/* ROW 3 — BOTTOM */
 .item-7 {
     bottom: 0;
     left: 40px;
@@ -256,7 +281,10 @@
     right: 40px;
 }
 
-/* --- Right Side: Content --- */
+/* ============================================
+   RIGHT SIDE: Content
+   ============================================ */
+
 .skill-content {
     flex: 1;
     min-width: 280px;
@@ -301,6 +329,7 @@
     transition: transform 0.3s ease;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
     height: 70px;
+    box-sizing: border-box;
 }
 
 .skill-card:hover {
@@ -326,7 +355,7 @@
     font-weight: 600;
 }
 
-/* Card Specifics */
+/* Card Colors */
 .card-1 {
     background-color: var(--primary-color);
     color: black;
@@ -356,9 +385,10 @@
     border: 1px solid #333;
 }
 
-/* ========== RESPONSIVE STYLES ========== */
+/* ============================================
+   RESPONSIVE — 1200px (Large Tablet)
+   ============================================ */
 
-/* Large Tablets */
 @media (max-width: 1200px) {
     .skill-container {
         flex-direction: column;
@@ -403,7 +433,10 @@
     }
 }
 
-/* Tablets */
+/* ============================================
+   RESPONSIVE — 992px (Tablet)
+   ============================================ */
+
 @media (max-width: 992px) {
     .visual-grid {
         width: 450px;
@@ -432,7 +465,10 @@
     }
 }
 
-/* Mobile Landscape / Small Tablets */
+/* ============================================
+   RESPONSIVE — 768px (Mobile Landscape)
+   ============================================ */
+
 @media (max-width: 768px) {
     .skill-section {
         padding: 60px 0;
@@ -444,64 +480,91 @@
     }
 
     .visual-grid {
-        width: 400px;
-        height: 400px;
+        width: 360px;
+        height: 360px;
     }
 
     .image-wrapper,
     .icon-wrapper,
     .center-wrapper {
-        width: 90px;
-        height: 90px;
+        width: 85px;
+        height: 85px;
     }
 
     .icon-wrapper img,
     .center-wrapper img {
-        width: 30px;
-        margin-bottom: 5px;
+        width: 28px;
+        margin-bottom: 4px;
     }
 
     .icon-wrapper span,
     .highlight-label {
-        font-size: 11px;
+        font-size: 10px;
     }
 
-    .item-1,
-    .item-3,
-    .item-7,
+    .item-1 {
+        top: 0;
+        left: 10px;
+    }
+
+    .item-3 {
+        top: 0;
+        right: 10px;
+    }
+
+    .item-7 {
+        bottom: 0;
+        left: 10px;
+    }
+
     .item-9 {
-        left: 20px;
-        right: 20px;
+        bottom: 0;
+        right: 10px;
     }
 
     .item-5 {
-        left: 100px;
+        left: 90px;
     }
 
     .skill-header h2 {
-        font-size: 42px;
-        margin-bottom: 35px;
+        font-size: 38px;
+        margin-bottom: 30px;
     }
 
     .skill-card {
-        padding: 15px 30px;
-        height: 65px;
+        padding: 14px 24px;
+        height: 62px;
     }
 
     .skill-info h3,
     .skill-info .percentage {
         font-size: 16px;
     }
+
+    .card-1 {
+        width: 100%;
+    }
+
+    .card-2 {
+        width: 100%;
+    }
+
+    .card-3 {
+        width: 100%;
+    }
 }
 
-/* Mobile Portrait */
+/* ============================================
+   RESPONSIVE — 576px (Mobile Portrait)
+   ============================================ */
+
 @media (max-width: 576px) {
     .skill-section {
         padding: 50px 0;
     }
 
     .skill-container {
-        padding: 0 15px;
+        padding: 0 16px;
         gap: 40px;
     }
 
@@ -511,32 +574,31 @@
     }
 
     .visual-grid {
-        width: 320px;
-        height: 320px;
+        width: 310px;
+        height: 310px;
     }
 
     .image-wrapper,
     .icon-wrapper,
     .center-wrapper {
-        width: 75px;
-        height: 75px;
+        width: 72px;
+        height: 72px;
     }
 
     .icon-wrapper img,
     .center-wrapper img {
-        width: 25px;
-        margin-bottom: 4px;
+        width: 24px;
+        margin-bottom: 3px;
     }
 
     .icon-wrapper span,
     .highlight-label {
-        font-size: 10px;
+        font-size: 9px;
     }
 
-    /* Adjust positions for smaller grid */
     .item-1 {
         top: 5px;
-        left: 10px;
+        left: 5px;
     }
 
     .item-2 {
@@ -545,30 +607,30 @@
 
     .item-3 {
         top: 5px;
-        right: 10px;
+        right: 5px;
     }
 
     .item-4 {
-        left: 5px;
+        left: 2px;
     }
 
     .item-5 {
-        left: 70px;
+        left: 65px;
     }
 
     .item-7 {
         bottom: 5px;
-        left: 10px;
+        left: 5px;
     }
 
     .item-9 {
         bottom: 5px;
-        right: 10px;
+        right: 5px;
     }
 
     .skill-header h2 {
-        font-size: 36px;
-        margin-bottom: 30px;
+        font-size: 32px;
+        margin-bottom: 28px;
     }
 
     .skill-header h2 br {
@@ -580,11 +642,10 @@
     }
 
     .skill-card {
-        padding: 12px 25px;
+        padding: 12px 20px;
         height: auto;
         min-height: 56px;
         width: 100% !important;
-        margin: 0 !important;
     }
 
     .skill-info h3,
@@ -593,40 +654,42 @@
     }
 
     .skill-card:hover {
-        transform: translateX(10px);
+        transform: translateX(8px);
     }
 }
 
-/* Extra Small Mobile */
+/* ============================================
+   RESPONSIVE — 400px (Small Phone)
+   ============================================ */
+
 @media (max-width: 400px) {
     .visual-grid {
-        width: 280px;
-        height: 280px;
+        width: 270px;
+        height: 270px;
     }
 
     .image-wrapper,
     .icon-wrapper,
     .center-wrapper {
-        width: 65px;
-        height: 65px;
+        width: 62px;
+        height: 62px;
     }
 
     .icon-wrapper img,
     .center-wrapper img {
-        width: 22px;
+        width: 20px;
     }
 
     .item-5 {
-        left: 60px;
+        left: 56px;
     }
 
     .skill-header h2 {
-        font-size: 32px;
+        font-size: 28px;
     }
 
     .skill-card {
-        padding: 10px 20px;
-        height: 55px;
+        padding: 10px 16px;
     }
 
     .skill-info h3,
@@ -635,7 +698,10 @@
     }
 }
 
-/* Mobile Grid Layout (Stack items vertically) */
+/* ============================================
+   RESPONSIVE — 320px (Very Small Phone)
+   ============================================ */
+
 @media (max-width: 320px) {
     .visual-grid {
         display: flex;
@@ -645,7 +711,7 @@
         position: relative;
         height: auto;
         width: 100%;
-        gap: 15px;
+        gap: 12px;
     }
 
     .grid-item {
@@ -655,27 +721,27 @@
         right: auto !important;
         bottom: auto !important;
         transform: none !important;
-        margin: 0 5px;
+        margin: 0 4px;
     }
 
     .item-center {
         order: -1;
-        margin-bottom: 20px;
+        margin-bottom: 10px;
     }
 
     .image-wrapper,
     .icon-wrapper,
     .center-wrapper {
-        width: 60px;
-        height: 60px;
+        width: 56px;
+        height: 56px;
     }
 
     .icon-wrapper img,
     .center-wrapper img {
-        width: 20px;
+        width: 18px;
     }
 
     .skill-header h2 {
-        font-size: 28px;
+        font-size: 26px;
     }
 }
